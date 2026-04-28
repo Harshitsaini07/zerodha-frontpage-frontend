@@ -1,0 +1,46 @@
+*{
+    background-color: rgb(33, 33, 33);
+    color: rgb(255, 255, 255);
+}
+nav{
+    display: flex;
+}
+
+navOptions{
+    display: flex;
+    justify-content: space-between;
+    margin: 10px;
+    padding: 10px;
+}
+
+#btn{
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    padding: 10px;
+}
+/* #searchBar{
+    color: black;
+} */
+
+#ctrHeading{
+    text-align: center;
+}
+
+.leftPortion{
+    padding-left: 20px;
+}
+
+.rightPortion{
+    text-align: right;
+}
+
+.frontPage{
+    display: flex;
+    justify-content: space-between;
+}
+
+#leftBg{
+    background-color: black;
+    border-radius: 45px;
+}

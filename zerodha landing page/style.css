@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+}
+
+.bottomDiv{
+    text-align: center;
+}
+
+img{
+    width: 100%;
+    height: auto;
+}
+
+nav{
+    border: black solid 1px;
+    display: flex;
+    justify-content: space-between;
+}
+
+#logo_pic_span{
+    width: 100px;
+    height: auto;
+    padding: 2px;
+}
+
+
+
+#btn{
+    background-color: #387ed1;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.navOptions{
+    display: flex;
+    justify-content: space-evenly;
+}
